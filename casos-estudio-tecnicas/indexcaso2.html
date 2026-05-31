@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de Estudio - Ejemplo</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">Gestión de Citas - Odontología</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dimensión ...</td>
+                <td>
+                    <select id="id-select-ejemplo">
+                        <option value="5" selected>5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="id-btn-cargar-ejemplo">Cargar Ejemplo</button>
+                </td>
+            </tr>
+           
+            <tr>
+                <td>
+                    <button id="id-btn-numero-citas">Número de Citas</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-numero-citas" rows="2" cols="30"></textarea> 
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-promedio">Promedio</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-promedio"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-critico">Citas Críticas (< 100)</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-critico"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-porcentaje">Porcentajes</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-porcentaje" rows="7" cols="30"></textarea>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script type="module" src="./js/appcaso2.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caso de Estudio - Agencia de Mensajería</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">Control de Envíos por Zona</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dimensión del Vector</td>
+                <td>
+                    <select id="id-select-ejemplo">
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7" selected>7</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="id-btn-cargar-ejemplo">Generar Datos </button>
+                </td>
+            </tr>
+           
+            <tr>
+                <td>
+                    <button id="id-btn-envios">Mostrar Envíos</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-envios" rows="8" cols="35"></textarea> 
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-superan">Superan el Promedio</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-superan" rows="2" cols="35"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-critico">Servicio Crítico (< 100)</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-critico" rows="1" cols="35"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-porcentaje">Porcentajes</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-porcentaje" rows="8" cols="35"></textarea>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script type="module" src="./js/appcaso3.js"></script>
+</body>
+</html>
